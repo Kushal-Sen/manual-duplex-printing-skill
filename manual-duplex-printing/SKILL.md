@@ -13,6 +13,19 @@ Two printer behaviours decide the settings, and both differ between printers:
 
 So never guess the settings for an unknown printer. Calibrate once (section 3), then save a profile (section 2).
 
+## 0. Start of every job: is this printer known?
+
+1. Find the printer's exact name (in the print dialog, or ask the user).
+2. Look for it in the profiles (section 2), and in any saved notes or memory about the user's printers.
+3. **Known and verified:** say which settings you'll use ("HP DeskJet 4800: evens Reverse, then odds Reverse") and go straight to the job. No test print.
+4. **Not known, or first time using this skill:** before printing anything, ask:
+   > This is the first time I'm printing double-sided on *[printer]*. Printers differ in how they feed and stack paper, so let's run a quick 4-page test on 2 sheets first. Used paper is fine. It takes a few minutes and avoids reprinting the whole job. Shall I run it?
+   - If yes: run section 3, then the real job with the settings it gives.
+   - If the user already knows the settings for this printer, use theirs, but still ask them to check the first two sheets of the real job back to back.
+   - If they decline the test: warn that the job may need reprinting, use the most common settings (Even Reverse, Odd Reverse), and print only the first 4 pages as a check before the rest.
+5. After a test passes, record the printer's settings so the question is not asked again: add a row to section 2 (propose an edit to this skill) and, if memory is available, save "[printer]: pass 1 …, pass 2 …, verified [date]".
+6. Re-run the test if the user changes printer, paper tray, or the way they turn the stack over, or if a job comes out wrong.
+
 ## 1. The reload ritual (always the same)
 
 Say this to the user word for word, every time:

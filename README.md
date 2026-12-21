@@ -28,6 +28,9 @@ Instead of guessing, the skill runs a **2-sheet calibration** once per printer a
 
 ## First use: calibrate your printer
 
+The skill checks whether it already knows your printer. The first time you use it on a printer, it offers this 4-page test before the real job; after the test passes, it saves the settings and skips the test from then on.
+
+
 1. Print [`assets/calibration-test-A4.pdf`](assets/calibration-test-A4.pdf) (or the [Letter](assets/calibration-test-Letter.pdf) version): **Even pages only, Normal order**.
 2. Pick up the pile exactly as it lies, turn it over as one block like a book page, keep the top edge going in first, and load it without reordering.
 3. Print **Odd pages only, Normal order**.
